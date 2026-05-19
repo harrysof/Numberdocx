@@ -1,4 +1,4 @@
-# Simple Word Page Stamper
+# Numberdocx
 
 A Windows desktop tool that adds precise page numbers (or any custom text) to `.docx` files using real Word page layout via COM automation.
 
@@ -16,7 +16,7 @@ Word's built-in page numbering lives in headers/footers and can be tricky to con
 ## Running
 
 ```bash
-python page_numbering_tool.py
+python main.py
 ```
 
 No installation needed. If `pywin32` is missing, a prompt will appear to install it.
